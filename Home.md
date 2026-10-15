@@ -26,3 +26,8 @@ Telegram-бот, который находит книгу по фразе из �
 
 - Репозиторий: https://github.com/snureeva389-wq/project
 - Wiki: https://github.com/snureeva389-wq/project/wiki
+
+## Команда и процесс
+
+- [Команда (Team)](Team)
+- [Процесс разработки (Development)](Development)
