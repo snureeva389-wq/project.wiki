@@ -20,6 +20,7 @@ Telegram-бот, который находит книгу по фразе из �
 ## Требования и архитектура
 
 - [Функциональные требования (Requirements)](Requirements)
+- [Нефункциональные требования (Non-functional-requirements)](Non-functional-requirements)
 
 ## Участники
 
