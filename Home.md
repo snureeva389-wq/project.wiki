@@ -22,6 +22,7 @@ Telegram-бот, который находит книгу по фразе из �
 - [Функциональные требования (Requirements)](Requirements)
 - [Нефункциональные требования (Non-functional-requirements)](Non-functional-requirements)
 - [Архитектура (Architecture / HLD)](Architecture)
+- [Декомпозиция и бэклог (WBS)](WBS)
 
 ## Участники
 
