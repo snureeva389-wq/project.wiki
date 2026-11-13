@@ -24,7 +24,7 @@ Telegram-бот, который находит книгу по фразе из �
 - [Архитектура (Architecture / HLD)](Architecture)
 - [Декомпозиция и бэклог (WBS)](WBS)
 - [Оценка задач и расписание (Estimation)](Estimation)
-- [Оценка задач и расписание (Estimation)](Estimation)
+
 
 ## Участники
 
