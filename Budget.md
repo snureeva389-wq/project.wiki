@@ -6,8 +6,7 @@
 
 - Google Sheets (доступ на чтение): https://docs.google.com/spreadsheets/d/1cRaSUg2ti3PGObPQQh9NMGz7CCn8aG6bZVoUCj8wfcg/edit?usp=sharing
 - График сверки часов в GitHub Insights (сумма Estimate по Phase): **[ВСТАВЬ ССЫЛКУ ИЛИ СКРИНШОТ]**
-- GitHub Project: **[ВСТАВЬ ССЫЛКУ НА PROJECT]**
-
+- GitHub Project: https://github.com/snureeva389-wq/project
 ## Листы документа
 
 | Лист | Что на нём |
