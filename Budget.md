@@ -5,7 +5,8 @@
 ## Ссылки
 
 - Google Sheets (доступ на чтение): https://docs.google.com/spreadsheets/d/1cRaSUg2ti3PGObPQQh9NMGz7CCn8aG6bZVoUCj8wfcg/edit?usp=sharing
-- График сверки часов в GitHub Insights (сумма Estimate по Phase): **[ВСТАВЬ ССЫЛКУ ИЛИ СКРИНШОТ]**
+- График сверки часов в GitHub Insights (сумма Estimate по Phase): 
+<img width="1235" height="568" alt="2026-11-26_16-41-18" src="https://github.com/user-attachments/assets/825f95ee-9778-4250-8fb9-e1604863504a" />
 - GitHub Project: https://github.com/snureeva389-wq/project
 ## Листы документа
 
